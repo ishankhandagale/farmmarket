@@ -1,0 +1,6 @@
+{
+  "name": "FarmMarket - AI & Data-Driven Small Farmer Selling Decision Assistant",
+  "description": "FarmMarket connects farmers with verified dealers and transporters, featuring transparent offer scoring, net return calculation, ML crop price prediction, and complete transaction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
